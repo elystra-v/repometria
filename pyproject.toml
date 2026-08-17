@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "repometria"
+version = "0.2.0"
+description = "A small, local repository structure reporter with a minimal GUI"
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [{ name = "Wei Xian" }]
+
+[project.scripts]
+repometria = "repometria.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
